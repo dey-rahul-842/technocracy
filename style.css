@@ -46,8 +46,9 @@ a{
     display:flex;
 }
 #logoDiv{
-    height:32px;
-    background-image: url("logoimage.png");
+    height:35px;
+    width:45px;
+    background-image: url("logoimage.jpg");
     background-size: cover;
     border-radius: 50%;
 }
@@ -129,8 +130,8 @@ p{
     color:white;
 }
 #tcp{
-    width:350px;
+    width:400px;
     height:130px;
-    background-image: url("TCP.png");
+    background-image: url("TCP.webp");
     background-size: cover;
 }
